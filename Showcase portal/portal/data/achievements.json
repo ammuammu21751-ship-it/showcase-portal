@@ -1,0 +1,272 @@
+{
+  "meta": {
+    "department": "Computer Science and Engineering",
+    "college": "Arunachala College of Engineering for Women",
+    "totalStudents": 240,
+    "academicYears": ["2025-26","2024-25","2023-24","2022-23"],
+    "batches": ["2022-2026","2023-2027","2024-2028","2025-2029"]
+  },
+  "categories": [
+    { "id":"hackathon",       "label":"Hackathon",          "group":"Innovation",           "icon":"fa-code",             "color":"#2563EB" },
+    { "id":"ideathon",        "label":"Ideathon",           "group":"Innovation",           "icon":"fa-lightbulb",        "color":"#7C3AED" },
+    { "id":"startup",         "label":"Startup",            "group":"Innovation",           "icon":"fa-rocket",           "color":"#06B6D4" },
+    { "id":"project",         "label":"Project",            "group":"Innovation",           "icon":"fa-diagram-project",  "color":"#0891b2" },
+    { "id":"research_paper",  "label":"Research Paper",     "group":"Research",             "icon":"fa-file-lines",       "color":"#059669" },
+    { "id":"journal",         "label":"Journal",            "group":"Research",             "icon":"fa-book-open",        "color":"#10b981" },
+    { "id":"article",         "label":"Article",            "group":"Research",             "icon":"fa-newspaper",        "color":"#34d399" },
+    { "id":"patent",          "label":"Patent",             "group":"Research",             "icon":"fa-certificate",      "color":"#f59e0b" },
+    { "id":"coding_comp",     "label":"Coding Competition", "group":"Technical",            "icon":"fa-terminal",         "color":"#ef4444" },
+    { "id":"tech_comp",       "label":"Technical Competition","group":"Technical",          "icon":"fa-trophy",           "color":"#f97316" },
+    { "id":"paper_present",   "label":"Paper Presentation", "group":"Technical",            "icon":"fa-chalkboard",       "color":"#eab308" },
+    { "id":"internship",      "label":"Internship",         "group":"Professional Dev",     "icon":"fa-briefcase",        "color":"#8b5cf6" },
+    { "id":"certification",   "label":"Certification",      "group":"Professional Dev",     "icon":"fa-medal",            "color":"#a78bfa" },
+    { "id":"workshop",        "label":"Workshop",           "group":"Professional Dev",     "icon":"fa-screwdriver-wrench","color":"#c4b5fd" },
+    { "id":"award",           "label":"Award",              "group":"Recognition",          "icon":"fa-star",             "color":"#fbbf24" },
+    { "id":"other",           "label":"Other Achievement",  "group":"Recognition",          "icon":"fa-award",            "color":"#94a3b8" }
+  ],
+  "achievements": [
+    {
+      "id":"ACH001","status":"verified","category":"hackathon","title":"Smart Campus IoT Solution",
+      "event":"Smart India Hackathon 2025","organizer":"Ministry of Education, Govt. of India",
+      "date":"2025-03-15","academicYear":"2025-26","batch":"2022-2026",
+      "position":"First Prize","prize":"₹1,00,000",
+      "students":["Priya Sharma","Divya Rajan","Meena Krishnan"],
+      "description":"Developed an IoT-based smart campus management system with real-time monitoring of energy, attendance and security.",
+      "certificate":"cert_ACH001.pdf","featured":true,"teamName":"TechVision"
+    },
+    {
+      "id":"ACH002","status":"verified","category":"hackathon","title":"AI-Powered Health Diagnosis",
+      "event":"HackFest 2025 – IIT Madras","organizer":"IIT Madras",
+      "date":"2025-01-20","academicYear":"2025-26","batch":"2023-2027",
+      "position":"Second Prize","prize":"₹50,000",
+      "students":["Ananya Suresh","Kavitha Murugan","Lakshmi Priya"],
+      "description":"Built an AI model for early detection of diabetic retinopathy using fundus images with 94% accuracy.",
+      "certificate":"cert_ACH002.pdf","featured":true,"teamName":"MedAI"
+    },
+    {
+      "id":"ACH003","status":"verified","category":"hackathon","title":"Blockchain-based Certificate Verification",
+      "event":"Hack the Future 2024","organizer":"Anna University",
+      "date":"2024-11-10","academicYear":"2024-25","batch":"2022-2026",
+      "position":"Third Prize","prize":"₹25,000",
+      "students":["Saranya Devi","Pooja Nair"],
+      "description":"Decentralized certificate verification system using Ethereum blockchain to prevent academic fraud.",
+      "certificate":"cert_ACH003.pdf","featured":false,"teamName":"ChainCert"
+    },
+    {
+      "id":"ACH004","status":"verified","category":"patent","title":"Smart Water Quality Monitoring Device",
+      "event":"Patent Grant – IPO India","organizer":"Intellectual Property Office, India",
+      "date":"2025-02-28","academicYear":"2025-26","batch":"2023-2027",
+      "position":"Patent Granted","prize":"",
+      "students":["Dr. Meenakshi R (Faculty)","Ranjitha S","Deepa M"],
+      "description":"Novel IoT device for real-time water quality monitoring using multi-parameter sensors with ML-based anomaly detection. Patent No: IN202541012345.",
+      "certificate":"cert_ACH004.pdf","featured":true,"teamName":""
+    },
+    {
+      "id":"ACH005","status":"verified","category":"journal","title":"Deep Learning for Tamil Script Recognition",
+      "event":"IEEE Transactions on Neural Networks","organizer":"IEEE",
+      "date":"2025-01-05","academicYear":"2025-26","batch":"2022-2026",
+      "position":"Published","prize":"",
+      "students":["Nithya Lakshmi","Preethi Raj"],
+      "description":"A novel CNN-LSTM architecture achieving 97.3% accuracy on Tamil handwritten character recognition. Published in IEEE TNNLS, Impact Factor: 14.255.",
+      "certificate":"cert_ACH005.pdf","featured":true,"teamName":""
+    },
+    {
+      "id":"ACH006","status":"verified","category":"research_paper","title":"Federated Learning for Privacy-Preserving Healthcare",
+      "event":"International Conference on Machine Learning (ICML) 2024","organizer":"ICML Foundation",
+      "date":"2024-07-22","academicYear":"2024-25","batch":"2022-2026",
+      "position":"Published & Presented","prize":"Best Paper Award",
+      "students":["Aishwarya K","Bhavani S","Chitra M"],
+      "description":"Proposed a federated learning framework for healthcare data analysis preserving patient privacy while achieving 96% diagnostic accuracy.",
+      "certificate":"cert_ACH006.pdf","featured":true,"teamName":""
+    },
+    {
+      "id":"ACH007","status":"verified","category":"startup","title":"EduTrack – Student Progress Analytics Platform",
+      "event":"NASSCOM Startup Challenge 2025","organizer":"NASSCOM",
+      "date":"2025-03-01","academicYear":"2025-26","batch":"2023-2027",
+      "position":"Selected Startup","prize":"₹5,00,000 Seed Funding",
+      "students":["Varsha Priya","Sindhu R","Malathi K"],
+      "description":"AI-powered student performance analytics platform adopted by 3 colleges. Currently serving 2000+ students.",
+      "certificate":"cert_ACH007.pdf","featured":true,"teamName":"EduTrack"
+    },
+    {
+      "id":"ACH008","status":"verified","category":"certification","title":"AWS Certified Solutions Architect",
+      "event":"AWS Certification Program","organizer":"Amazon Web Services",
+      "date":"2025-02-10","academicYear":"2025-26","batch":"2024-2028",
+      "position":"Certified","prize":"",
+      "students":["Keerthana V"],
+      "description":"Achieved AWS Certified Solutions Architect – Associate level certification demonstrating cloud architecture expertise.",
+      "certificate":"cert_ACH008.pdf","featured":false,"teamName":""
+    },
+    {
+      "id":"ACH009","status":"verified","category":"certification","title":"Google Cloud Professional Data Engineer",
+      "event":"Google Cloud Certification","organizer":"Google",
+      "date":"2025-01-18","academicYear":"2025-26","batch":"2024-2028",
+      "position":"Certified","prize":"",
+      "students":["Pavithra S"],
+      "description":"Professional level Google Cloud certification in data engineering and ML pipeline development.",
+      "certificate":"cert_ACH009.pdf","featured":false,"teamName":""
+    },
+    {
+      "id":"ACH010","status":"verified","category":"internship","title":"Software Engineering Intern – Google",
+      "event":"Google STEP Internship 2025","organizer":"Google India",
+      "date":"2025-05-01","academicYear":"2025-26","batch":"2022-2026",
+      "position":"Intern – Offered PPO","prize":"₹1.2L/month stipend",
+      "students":["Dharshini R"],
+      "description":"Selected for Google's prestigious STEP internship program. Worked on Google Maps optimization algorithms. Received Pre-Placement Offer.",
+      "certificate":"cert_ACH010.pdf","featured":true,"teamName":""
+    },
+    {
+      "id":"ACH011","status":"verified","category":"internship","title":"Research Intern – IIT Bombay",
+      "event":"IIT Bombay Summer Research Fellowship","organizer":"IIT Bombay",
+      "date":"2024-05-15","academicYear":"2024-25","batch":"2022-2026",
+      "position":"Research Intern","prize":"₹25,000 stipend",
+      "students":["Nandhini K","Revathi P"],
+      "description":"Conducted research on quantum computing algorithms for optimization problems under Prof. Sanjay Ghemawat.",
+      "certificate":"cert_ACH011.pdf","featured":false,"teamName":""
+    },
+    {
+      "id":"ACH012","status":"verified","category":"award","title":"Best Outgoing Student – University Gold Medal",
+      "event":"Anna University Convocation 2024","organizer":"Anna University",
+      "date":"2024-11-30","academicYear":"2024-25","batch":"2020-2024",
+      "position":"Gold Medal","prize":"University Gold Medal",
+      "students":["Swetha Lakshmi"],
+      "description":"Awarded University Gold Medal for academic excellence with 9.8 CGPA and outstanding contributions to research and innovation.",
+      "certificate":"cert_ACH012.pdf","featured":true,"teamName":""
+    },
+    {
+      "id":"ACH013","status":"verified","category":"coding_comp","title":"LeetCode Global Ranking – Top 500",
+      "event":"LeetCode Weekly Contest 2025","organizer":"LeetCode",
+      "date":"2025-02-05","academicYear":"2025-26","batch":"2023-2027",
+      "position":"Global Rank 342","prize":"",
+      "students":["Janani M"],
+      "description":"Achieved global rank 342 out of 25,000+ participants in LeetCode Weekly Contest demonstrating exceptional algorithmic problem-solving skills.",
+      "certificate":"cert_ACH013.pdf","featured":false,"teamName":""
+    },
+    {
+      "id":"ACH014","status":"verified","category":"coding_comp","title":"ICPC Asia Regional – Qualified",
+      "event":"ICPC Asia Regional 2024","organizer":"ICPC Foundation",
+      "date":"2024-12-08","academicYear":"2024-25","batch":"2022-2026",
+      "position":"Qualified – Top 50","prize":"",
+      "students":["Abinaya S","Geetha R","Hema Priya"],
+      "description":"Qualified for ICPC Asia Regional Contest, ranking in top 50 teams from South India zone.",
+      "certificate":"cert_ACH014.pdf","featured":true,"teamName":"AlgoQueens"
+    },
+    {
+      "id":"ACH015","status":"verified","category":"paper_present","title":"Quantum Computing in Cryptography",
+      "event":"National Conference on Emerging Technologies (NCET) 2025","organizer":"PSG College of Technology",
+      "date":"2025-02-20","academicYear":"2025-26","batch":"2023-2027",
+      "position":"Best Paper Award","prize":"₹5,000",
+      "students":["Indhumathi K","Jayashree V"],
+      "description":"Presented research on post-quantum cryptographic algorithms and their implementation challenges in current infrastructure.",
+      "certificate":"cert_ACH015.pdf","featured":false,"teamName":""
+    },
+    {
+      "id":"ACH016","status":"verified","category":"ideathon","title":"AgriTech Smart Irrigation System",
+      "event":"Ideathon 2025 – DRDO","organizer":"DRDO",
+      "date":"2025-01-30","academicYear":"2025-26","batch":"2024-2028",
+      "position":"First Prize","prize":"₹30,000",
+      "students":["Kiruthika S","Lavanya M","Madhumitha R"],
+      "description":"Proposed an AI-driven precision irrigation system using soil sensors and weather prediction to reduce water usage by 40%.",
+      "certificate":"cert_ACH016.pdf","featured":true,"teamName":"GreenTech"
+    },
+    {
+      "id":"ACH017","status":"verified","category":"journal","title":"Explainable AI for Medical Imaging",
+      "event":"Springer Nature – Journal of Medical Systems","organizer":"Springer",
+      "date":"2024-09-15","academicYear":"2024-25","batch":"2021-2025",
+      "position":"Published","prize":"",
+      "students":["Nivetha P","Oviya S"],
+      "description":"Published research on explainable AI techniques for improving transparency in medical image diagnosis systems.",
+      "certificate":"cert_ACH017.pdf","featured":false,"teamName":""
+    },
+    {
+      "id":"ACH018","status":"verified","category":"workshop","title":"Conducted National Workshop on Deep Learning",
+      "event":"AICTE Sponsored Workshop","organizer":"AICTE / Arunachala College",
+      "date":"2024-10-05","academicYear":"2024-25","batch":"2022-2026",
+      "position":"Resource Person","prize":"",
+      "students":["Preethi Devi","Ramya K"],
+      "description":"Conducted a 3-day AICTE-sponsored national workshop on Deep Learning and Computer Vision attended by 120 participants from 15 colleges.",
+      "certificate":"cert_ACH018.pdf","featured":false,"teamName":""
+    },
+    {
+      "id":"ACH019","status":"verified","category":"tech_comp","title":"Robocon India 2025 – Regional Champions",
+      "event":"ABU Robocon India 2025","organizer":"Doordarshan / ABU",
+      "date":"2025-02-14","academicYear":"2025-26","batch":"2023-2027",
+      "position":"Regional Champions","prize":"₹75,000",
+      "students":["Sarumathi K","Thenmozhi R","Uma Devi S","Vaishnavi P"],
+      "description":"Designed and built autonomous robots for the ABU Robocon 2025 theme, winning the South India regional championship.",
+      "certificate":"cert_ACH019.pdf","featured":true,"teamName":"RoboQueens"
+    },
+    {
+      "id":"ACH020","status":"verified","category":"patent","title":"AI-based Crop Disease Detection System",
+      "event":"Patent Filed – IPO India","organizer":"Intellectual Property Office, India",
+      "date":"2024-08-20","academicYear":"2024-25","batch":"2021-2025",
+      "position":"Patent Filed","prize":"",
+      "students":["Yamini S","Zara Fathima"],
+      "description":"Filed patent for an AI-powered mobile application that detects crop diseases from leaf images with 95% accuracy using transfer learning.",
+      "certificate":"cert_ACH020.pdf","featured":false,"teamName":""
+    },
+    {
+      "id":"ACH021","status":"verified","category":"hackathon","title":"Cybersecurity Threat Detection System",
+      "event":"CyberHack 2024 – ISRO","organizer":"ISRO",
+      "date":"2024-09-25","academicYear":"2024-25","batch":"2022-2026",
+      "position":"Second Prize","prize":"₹40,000",
+      "students":["Abarna M","Bharathi S","Chandra K"],
+      "description":"Developed a real-time network intrusion detection system using ML achieving 99.2% detection accuracy on benchmark datasets.",
+      "certificate":"cert_ACH021.pdf","featured":false,"teamName":"CyberShield"
+    },
+    {
+      "id":"ACH022","status":"verified","category":"certification","title":"Microsoft Azure AI Engineer Associate",
+      "event":"Microsoft Certification","organizer":"Microsoft",
+      "date":"2025-03-05","academicYear":"2025-26","batch":"2023-2027",
+      "position":"Certified","prize":"",
+      "students":["Deepika R"],
+      "description":"Achieved Microsoft Azure AI Engineer Associate certification demonstrating expertise in AI solution design and implementation.",
+      "certificate":"cert_ACH022.pdf","featured":false,"teamName":""
+    },
+    {
+      "id":"ACH023","status":"verified","category":"article","title":"The Future of Quantum Internet",
+      "event":"IEEE Spectrum Magazine","organizer":"IEEE",
+      "date":"2024-11-01","academicYear":"2024-25","batch":"2021-2025",
+      "position":"Published","prize":"",
+      "students":["Ezhilarasi P"],
+      "description":"Technical article on quantum internet architecture and its implications for secure communication published in IEEE Spectrum.",
+      "certificate":"cert_ACH023.pdf","featured":false,"teamName":""
+    },
+    {
+      "id":"ACH024","status":"verified","category":"award","title":"INSPIRE Scholarship – DST",
+      "event":"DST INSPIRE Scholarship 2024","organizer":"Department of Science & Technology, Govt. of India",
+      "date":"2024-07-01","academicYear":"2024-25","batch":"2022-2026",
+      "position":"Scholarship Awarded","prize":"₹80,000/year",
+      "students":["Fathima Nisha"],
+      "description":"Awarded prestigious DST INSPIRE scholarship for exceptional academic performance and research potential in science and technology.",
+      "certificate":"cert_ACH024.pdf","featured":true,"teamName":""
+    },
+    {
+      "id":"ACH025","status":"verified","category":"project","title":"Sign Language to Text Converter",
+      "event":"National Project Competition – TCS","organizer":"Tata Consultancy Services",
+      "date":"2025-01-12","academicYear":"2025-26","batch":"2024-2028",
+      "position":"First Prize","prize":"₹20,000",
+      "students":["Gayathri S","Harini M","Ishwarya K"],
+      "description":"Real-time sign language recognition system using MediaPipe and LSTM achieving 98% accuracy for Indian Sign Language.",
+      "certificate":"cert_ACH025.pdf","featured":true,"teamName":"SignBridge"
+    },
+    {
+      "id":"ACH026","status":"pending","category":"hackathon","title":"Smart Traffic Management System",
+      "event":"HackNITT 2025","organizer":"NIT Trichy",
+      "date":"2025-04-10","academicYear":"2025-26","batch":"2024-2028",
+      "position":"First Prize","prize":"₹50,000",
+      "students":["Janaki R","Kamala S"],
+      "description":"AI-based adaptive traffic signal control system reducing average wait time by 35%.",
+      "certificate":"cert_ACH026.pdf","featured":false,"teamName":"TrafficAI"
+    },
+    {
+      "id":"ACH027","status":"pending","category":"journal","title":"Transformer Models for Code Generation",
+      "event":"ACM Computing Surveys","organizer":"ACM",
+      "date":"2025-04-01","academicYear":"2025-26","batch":"2023-2027",
+      "position":"Under Review","prize":"",
+      "students":["Lalitha M","Malar K"],
+      "description":"Survey paper on large language models for automated code generation and their evaluation benchmarks.",
+      "certificate":"cert_ACH027.pdf","featured":false,"teamName":""
+    }
+  ]
+}

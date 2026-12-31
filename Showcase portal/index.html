@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Innovation Portal – CSE Department</title>
+  <!-- Font Awesome for icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+
+  <!-- ===== BACKGROUND CANVAS (particle network) ===== -->
+  <canvas id="bgCanvas" aria-hidden="true"></canvas>
+
+  <!-- ===== BACKGROUND GRADIENT ORBS ===== -->
+  <div class="bg-circles" aria-hidden="true">
+    <span></span><span></span><span></span>
+  </div>
+
+  <!-- ===== FLOATING TECH ICONS ===== -->
+  <div class="bg-icons" aria-hidden="true">
+    <i class="bg-icon fa-solid fa-user-graduate"></i>
+    <i class="bg-icon fa-solid fa-chalkboard-user"></i>
+    <i class="bg-icon fa-solid fa-people-roof"></i>
+    <i class="bg-icon fa-solid fa-building-columns"></i>
+    <i class="bg-icon fa-solid fa-lightbulb"></i>
+    <i class="bg-icon fa-solid fa-microchip"></i>
+    <i class="bg-icon fa-solid fa-code"></i>
+    <i class="bg-icon fa-solid fa-rocket"></i>
+    <i class="bg-icon fa-solid fa-network-wired"></i>
+    <i class="bg-icon fa-solid fa-flask"></i>
+  </div>
+
+  <!-- ===== HEADER ===== -->
+  <header class="site-header">
+    <img src="college logo.jpeg" alt="Arunachala College Logo" class="college-logo"/>
+    <h1 class="college-name">Arunachala College of Engineering for Women</h1>
+    <h2 class="dept-name">Department of Computer Science and Engineering</h2>
+    <div class="portal-badge">
+      <i class="fa-solid fa-lightbulb"></i>
+      <span>Innovation Portal</span>
+    </div>
+    <p class="portal-tagline">"Achievements beyond Expectations"</p>
+  </header>
+
+  <!-- ===== MAIN CARDS GRID ===== -->
+  <main class="cards-grid">
+
+    <!-- Card 1: Students -->
+    <div class="card" onclick="location.href='auth.html?role=student'">
+      <div class="card-icon student-icon">
+        <i class="fa-solid fa-user-graduate"></i>
+      </div>
+      <h3 class="card-title">STUDENTS</h3>
+      <p class="card-subtitle">Student Innovation Portal</p>
+      <button class="login-btn" aria-label="Student Login">
+        Login <i class="fa-solid fa-arrow-right"></i>
+      </button>
+    </div>
+
+    <!-- Card 2: Faculty -->
+    <div class="card" onclick="location.href='auth.html?role=faculty'">
+      <div class="card-icon faculty-icon">
+        <i class="fa-solid fa-chalkboard-user"></i>
+      </div>
+      <h3 class="card-title">FACULTY</h3>
+      <p class="card-subtitle">Faculty Innovation Portal</p>
+      <button class="login-btn" aria-label="Faculty Login">
+        Login <i class="fa-solid fa-arrow-right"></i>
+      </button>
+    </div>
+
+    <!-- Card 3: Parents -->
+    <div class="card" onclick="location.href='auth.html?role=parent'">
+      <div class="card-icon parent-icon">
+        <i class="fa-solid fa-people-roof"></i>
+      </div>
+      <h3 class="card-title">PARENTS</h3>
+      <p class="card-subtitle">Parent Innovation Portal</p>
+      <button class="login-btn" aria-label="Parent Login">
+        Login <i class="fa-solid fa-arrow-right"></i>
+      </button>
+    </div>
+
+    <!-- Card 4: Enterprises Hub -->
+    <div class="card" onclick="location.href='auth.html?role=enterprise'">
+      <div class="card-icon enterprise-icon">
+        <i class="fa-solid fa-building-columns"></i>
+      </div>
+      <h3 class="card-title">ENTERPRISES HUB</h3>
+      <p class="card-subtitle">Industry &amp; Enterprise Portal</p>
+      <button class="login-btn" aria-label="Enterprise Login">
+        Login <i class="fa-solid fa-arrow-right"></i>
+      </button>
+    </div>
+
+  </main>
+
+  <!-- ===== LOGIN MODAL ===== -->
+  <div id="loginModal" class="modal-overlay" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal-box">
+
+      <!-- Modal Header -->
+      <div class="modal-header" id="modalHeader">
+        <div class="modal-icon" id="modalIcon"></div>
+        <h2 id="modalTitle">Login</h2>
+        <p id="modalSubtitle"></p>
+      </div>
+
+      <!-- Login Form -->
+      <form id="loginForm" class="login-form" novalidate>
+
+        <div class="form-group">
+          <label for="username">
+            <i class="fa-solid fa-envelope"></i> Email / Username
+          </label>
+          <input type="text" id="username" placeholder="Enter your email or username" autocomplete="username"/>
+        </div>
+
+        <div class="form-group">
+          <label for="password">
+            <i class="fa-solid fa-lock"></i> Password
+          </label>
+          <div class="password-wrap">
+            <input type="password" id="password" placeholder="Enter your password" autocomplete="current-password"/>
+            <button type="button" class="toggle-pw" onclick="togglePassword()" aria-label="Toggle password visibility">
+              <i class="fa-solid fa-eye" id="eyeIcon"></i>
+            </button>
+          </div>
+        </div>
+
+        <!-- Feedback message area -->
+        <p id="formMessage" class="form-message" aria-live="polite"></p>
+
+        <!-- Form Buttons -->
+        <div class="form-actions">
+          <button type="button" class="btn-back" onclick="closeModal()">
+            <i class="fa-solid fa-arrow-left"></i> Back
+          </button>
+          <button type="submit" class="btn-login">
+            Login <i class="fa-solid fa-right-to-bracket"></i>
+          </button>
+        </div>
+
+      </form>
+    </div>
+  </div>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="site-footer">
+    <p>&copy; 2025 Arunachala College of Engineering for Women – CSE Department</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

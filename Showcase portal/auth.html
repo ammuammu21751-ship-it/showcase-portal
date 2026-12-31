@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Authentication – Showcase Portal</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="auth.css"/>
+</head>
+<body>
+
+  <!-- Particle canvas background -->
+  <canvas id="bgCanvas" aria-hidden="true"></canvas>
+  <div class="bg-orbs" aria-hidden="true">
+    <span></span><span></span><span></span>
+  </div>
+
+  <div class="auth-wrapper">
+
+    <!-- ===== LEFT PANEL – Branding ===== -->
+    <aside class="left-panel">
+      <div class="left-inner">
+        <img src="college logo.jpeg" alt="College Logo" class="auth-logo"/>
+        <h1 class="auth-college">Arunachala College of<br/>Engineering for Women</h1>
+        <p class="auth-dept">Dept. of Computer Science &amp; Engineering</p>
+
+        <div class="portal-pill">
+          <i class="fa-solid fa-lightbulb"></i> Innovation Portal
+        </div>
+        <p class="auth-tagline">"Achievements beyond Expectations"</p>
+
+        <!-- Illustration / feature list -->
+        <ul class="feature-list">
+          <li><i class="fa-solid fa-user-graduate"></i> Student Projects &amp; Achievements</li>
+          <li><i class="fa-solid fa-chalkboard-user"></i> Faculty Research &amp; Mentorship</li>
+          <li><i class="fa-solid fa-people-roof"></i> Parent Progress Tracking</li>
+          <li><i class="fa-solid fa-building-columns"></i> Industry &amp; Enterprise Connect</li>
+          <li><i class="fa-solid fa-shield-halved"></i> Secure OTP-Based Verification</li>
+        </ul>
+
+        <a href="index.html" class="back-home">
+          <i class="fa-solid fa-arrow-left"></i> Back to Portal
+        </a>
+      </div>
+    </aside>
+
+    <!-- ===== RIGHT PANEL – Auth Forms ===== -->
+    <main class="right-panel">
+
+      <!-- Mobile-only header -->
+      <div class="mobile-header">
+        <img src="college logo.jpeg" alt="Logo" class="mob-logo"/>
+        <div>
+          <p class="mob-college">Arunachala College of Engineering for Women</p>
+          <p class="mob-dept">CSE Department – Innovation Portal</p>
+        </div>
+      </div>
+
+      <!-- Role selector tabs -->
+      <div class="role-tabs" id="roleTabs">
+        <button class="role-tab active" data-role="student"    onclick="switchRole('student')">
+          <i class="fa-solid fa-user-graduate"></i><span>Student</span>
+        </button>
+        <button class="role-tab" data-role="faculty"   onclick="switchRole('faculty')">
+          <i class="fa-solid fa-chalkboard-user"></i><span>Faculty</span>
+        </button>
+        <button class="role-tab" data-role="parent"    onclick="switchRole('parent')">
+          <i class="fa-solid fa-people-roof"></i><span>Parent</span>
+        </button>
+        <button class="role-tab" data-role="enterprise" onclick="switchRole('enterprise')">
+          <i class="fa-solid fa-building-columns"></i><span>Enterprise</span>
+        </button>
+      </div>
+
+      <!-- ===== STEP 1: REGISTRATION FORMS ===== -->
+      <div class="form-card" id="formCard">
+
+        <!-- ── STUDENT FORM ── -->
+        <form class="reg-form active" id="form-student" data-role="student" novalidate>
+          <div class="form-head">
+            <div class="form-icon student-grad"><i class="fa-solid fa-user-graduate"></i></div>
+            <div>
+              <h2>Student Registration</h2>
+              <p>Create your student account</p>
+            </div>
+          </div>
+          <div class="row-2">
+            <div class="fg">
+              <label><i class="fa-solid fa-user"></i> First Name</label>
+              <input type="text" name="firstName" placeholder="First name" autocomplete="given-name"/>
+            </div>
+            <div class="fg">
+              <label><i class="fa-solid fa-user"></i> Last Name</label>
+              <input type="text" name="lastName" placeholder="Last name" autocomplete="family-name"/>
+            </div>
+          </div>
+          <div class="fg">
+            <label><i class="fa-solid fa-envelope"></i> Email or Username</label>
+            <input type="text" name="email" placeholder="Enter email or username" autocomplete="email"/>
+          </div>
+          <div class="fg">
+            <label><i class="fa-solid fa-lock"></i> Password</label>
+            <div class="pw-wrap">
+              <input type="password" name="password" placeholder="Create a password" autocomplete="new-password"/>
+              <button type="button" class="eye-btn" onclick="togglePw(this)"><i class="fa-solid fa-eye"></i></button>
+            </div>
+            <span class="pw-hint">Min. 8 characters with letters &amp; numbers</span>
+          </div>
+          <p class="msg" aria-live="polite"></p>
+          <button type="submit" class="btn-next">Next <i class="fa-solid fa-arrow-right"></i></button>
+          <p class="login-link">Already have an account? <a href="#" onclick="showLoginTab(event,'student')">Login</a></p>
+        </form>
+
+        <!-- ── FACULTY FORM ── -->
+        <form class="reg-form" id="form-faculty" data-role="faculty" novalidate>
+          <div class="form-head">
+            <div class="form-icon faculty-grad"><i class="fa-solid fa-chalkboard-user"></i></div>
+            <div>
+              <h2>Faculty Registration</h2>
+              <p>Create your faculty account</p>
+            </div>
+          </div>
+          <div class="row-2">
+            <div class="fg">
+              <label><i class="fa-solid fa-user"></i> First Name</label>
+              <input type="text" name="firstName" placeholder="First name" autocomplete="given-name"/>
+            </div>
+            <div class="fg">
+              <label><i class="fa-solid fa-user"></i> Last Name</label>
+              <input type="text" name="lastName" placeholder="Last name" autocomplete="family-name"/>
+            </div>
+          </div>
+          <div class="fg">
+            <label><i class="fa-solid fa-id-badge"></i> Faculty ID</label>
+            <input type="text" name="facultyId" placeholder="e.g. FAC-2024-001"/>
+          </div>
+          <div class="fg">
+            <label><i class="fa-solid fa-envelope"></i> Email</label>
+            <input type="email" name="email" placeholder="Official email address" autocomplete="email"/>
+          </div>
+          <div class="fg">
+            <label><i class="fa-solid fa-lock"></i> Password</label>
+            <div class="pw-wrap">
+              <input type="password" name="password" placeholder="Create a password" autocomplete="new-password"/>
+              <button type="button" class="eye-btn" onclick="togglePw(this)"><i class="fa-solid fa-eye"></i></button>
+            </div>
+            <span class="pw-hint">Min. 8 characters with letters &amp; numbers</span>
+          </div>
+          <p class="msg" aria-live="polite"></p>
+          <button type="submit" class="btn-next">Next <i class="fa-solid fa-arrow-right"></i></button>
+          <p class="login-link">Already have an account? <a href="#" onclick="showLoginTab(event,'faculty')">Login</a></p>
+        </form>
+
+        <!-- ── PARENT FORM ── -->
+        <form class="reg-form" id="form-parent" data-role="parent" novalidate>
+          <div class="form-head">
+            <div class="form-icon parent-grad"><i class="fa-solid fa-people-roof"></i></div>
+            <div>
+              <h2>Parent Registration</h2>
+              <p>Create your parent account</p>
+            </div>
+          </div>
+          <div class="row-2">
+            <div class="fg">
+              <label><i class="fa-solid fa-user"></i> First Name</label>
+              <input type="text" name="firstName" placeholder="First name" autocomplete="given-name"/>
+            </div>
+            <div class="fg">
+              <label><i class="fa-solid fa-user"></i> Last Name</label>
+              <input type="text" name="lastName" placeholder="Last name" autocomplete="family-name"/>
+            </div>
+          </div>
+          <div class="fg">
+            <label><i class="fa-solid fa-mobile-screen"></i> Mobile Number</label>
+            <div class="phone-wrap">
+              <span class="dial-code">+91</span>
+              <input type="tel" name="mobile" placeholder="10-digit mobile number" maxlength="10" autocomplete="tel"/>
+            </div>
+            <span class="pw-hint">OTP will be sent to this number via SMS</span>
+          </div>
+          <p class="msg" aria-live="polite"></p>
+          <button type="submit" class="btn-next">Send OTP <i class="fa-solid fa-paper-plane"></i></button>
+          <p class="login-link">Already have an account? <a href="#" onclick="showLoginTab(event,'parent')">Login</a></p>
+        </form>
+
+        <!-- ── ENTERPRISE FORM ── -->
+        <form class="reg-form" id="form-enterprise" data-role="enterprise" novalidate>
+          <div class="form-head">
+            <div class="form-icon enterprise-grad"><i class="fa-solid fa-building-columns"></i></div>
+            <div>
+              <h2>Enterprise Registration</h2>
+              <p>Connect your organisation</p>
+            </div>
+          </div>
+          <div class="row-2">
+            <div class="fg">
+              <label><i class="fa-solid fa-user"></i> First Name</label>
+              <input type="text" name="firstName" placeholder="First name" autocomplete="given-name"/>
+            </div>
+            <div class="fg">
+              <label><i class="fa-solid fa-user"></i> Last Name</label>
+              <input type="text" name="lastName" placeholder="Last name" autocomplete="family-name"/>
+            </div>
+          </div>
+          <div class="fg">
+            <label><i class="fa-solid fa-building"></i> Company Name</label>
+            <input type="text" name="company" placeholder="Official company name"/>
+          </div>
+          <div class="fg">
+            <label><i class="fa-solid fa-envelope"></i> Official Company Email</label>
+            <input type="email" name="email" placeholder="company@domain.com" autocomplete="email"/>
+          </div>
+          <p class="msg" aria-live="polite"></p>
+          <button type="submit" class="btn-next">Next <i class="fa-solid fa-arrow-right"></i></button>
+          <p class="login-link">Already registered? <a href="#" onclick="showLoginTab(event,'enterprise')">Login</a></p>
+        </form>
+
+      </div><!-- /form-card -->
+
+      <!-- ===== STEP 2: OTP VERIFICATION ===== -->
+      <div class="form-card hidden" id="otpCard">
+        <div class="otp-head" id="otpHead"></div>
+
+        <div class="otp-info" id="otpInfo"></div>
+
+        <!-- Security notice -->
+        <div class="otp-notice">
+          <i class="fa-solid fa-shield-halved"></i>
+          OTP has been sent securely. Do not share it with anyone.
+        </div>
+
+        <!-- 6-digit OTP boxes -->
+        <div class="otp-boxes" id="otpBoxes">
+          <input class="otp-digit" type="text" maxlength="1" inputmode="numeric" pattern="[0-9]" aria-label="OTP digit 1"/>
+          <input class="otp-digit" type="text" maxlength="1" inputmode="numeric" pattern="[0-9]" aria-label="OTP digit 2"/>
+          <input class="otp-digit" type="text" maxlength="1" inputmode="numeric" pattern="[0-9]" aria-label="OTP digit 3"/>
+          <input class="otp-digit" type="text" maxlength="1" inputmode="numeric" pattern="[0-9]" aria-label="OTP digit 4"/>
+          <input class="otp-digit" type="text" maxlength="1" inputmode="numeric" pattern="[0-9]" aria-label="OTP digit 5"/>
+          <input class="otp-digit" type="text" maxlength="1" inputmode="numeric" pattern="[0-9]" aria-label="OTP digit 6"/>
+        </div>
+
+        <!-- Countdown timer -->
+        <div class="otp-timer">
+          <i class="fa-regular fa-clock"></i>
+          OTP expires in <span id="countdown" class="timer-val">05:00</span>
+        </div>
+
+        <p class="msg" id="otpMsg" aria-live="polite"></p>
+
+        <button class="btn-next" id="btnVerify" onclick="verifyOTP()">
+          <i class="fa-solid fa-shield-halved"></i> Verify OTP
+        </button>
+
+        <div class="otp-actions">
+          <button class="btn-ghost" id="btnResend" onclick="resendOTP()" disabled>
+            <i class="fa-solid fa-rotate-right"></i> Resend OTP
+          </button>
+          <button class="btn-ghost" onclick="backToForm()">
+            <i class="fa-solid fa-arrow-left"></i> Back
+          </button>
+        </div>
+      </div>
+
+      <!-- ===== STEP 3: SUCCESS ===== -->
+      <div class="form-card hidden" id="successCard">
+        <div class="success-wrap">
+          <div class="success-icon"><i class="fa-solid fa-circle-check"></i></div>
+          <h2 id="successTitle">Verified!</h2>
+          <p id="successMsg">Your account has been verified successfully.</p>
+          <div class="progress-bar"><div class="progress-fill" id="progressFill"></div></div>
+          <p class="redirect-note">Redirecting to your dashboard…</p>
+        </div>
+      </div>
+
+      <!-- ===== LOGIN TAB (existing users) ===== -->
+      <div class="form-card hidden" id="loginCard">
+        <form class="reg-form active" id="loginForm" novalidate>
+          <div class="form-head" id="loginHead"></div>
+          <div class="fg">
+            <label><i class="fa-solid fa-envelope"></i> Email / Username / Mobile</label>
+            <input type="text" id="loginIdentifier" placeholder="Enter your email, username or mobile" autocomplete="username"/>
+          </div>
+          <div class="fg" id="loginPwGroup">
+            <label><i class="fa-solid fa-lock"></i> Password</label>
+            <div class="pw-wrap">
+              <input type="password" id="loginPassword" placeholder="Enter your password" autocomplete="current-password"/>
+              <button type="button" class="eye-btn" onclick="togglePwById('loginPassword', this)"><i class="fa-solid fa-eye"></i></button>
+            </div>
+          </div>
+          <p class="msg" id="loginMsg" aria-live="polite"></p>
+          <button type="submit" class="btn-next">Login <i class="fa-solid fa-right-to-bracket"></i></button>
+          <p class="login-link">New here? <a href="#" onclick="backToRegister(event)">Register</a></p>
+        </form>
+      </div>
+
+    </main>
+  </div><!-- /auth-wrapper -->
+
+  <script src="auth.js"></script>
+</body>
+</html>
